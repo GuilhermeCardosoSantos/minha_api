@@ -143,6 +143,7 @@ STATIC_URL = 'static/'
 
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 
+AUTH_USER_MODEL = 'users.User'
 
 LANGUAGE_CODE = 'pt-br'   # muda de 'en-us' para 'pt-br'
 TIME_ZONE = 'America/Sao_Paulo'  # fuso horário correto
